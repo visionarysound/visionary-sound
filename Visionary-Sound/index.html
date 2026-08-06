@@ -1,0 +1,889 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- ============================================================
+       VISIONARY SOUND — AI-Powered Mobility for the Visually Impaired
+       Semantic, SEO-optimized, accessibility-friendly markup
+  ============================================================ -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Primary SEO -->
+  <title>Visionary Sound — See Beyond Vision | AI Mobility for the Visually Impaired</title>
+  <meta name="description" content="Visionary Sound is an AI-powered mobility system — Smart AI Glasses and a Smart Cane with computer vision, LiDAR, object detection and voice guidance for safe, independent navigation." />
+  <meta name="keywords" content="Visionary Sound, smart cane, AI glasses, assistive technology, visually impaired, LiDAR, object detection, voice guidance, navigation" />
+  <meta name="author" content="Visionary Sound" />
+  <meta name="theme-color" content="#1B2B5C" />
+  <link rel="canonical" href="https://visionarysound.in/" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Visionary Sound — See Beyond Vision" />
+  <meta property="og:description" content="AI Smart Glasses + Smart Cane. Real-time navigation, obstacle avoidance and voice guidance for visually impaired people." />
+  <meta property="og:url" content="https://visionarysound.in/" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Visionary Sound — See Beyond Vision" />
+  <meta name="twitter:description" content="AI-powered mobility system for visually impaired people." />
+
+  <!-- Favicon -->
+  <link rel="icon" href="assets/icons/Website ICON.png" sizes="any" />
+
+  <!-- Google Fonts: Poppins (display) + Inter (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome (social + a few utility icons) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+
+<body>
+
+  <!-- ==================== PAGE LOADER ==================== -->
+  <div class="loader" id="loader" aria-hidden="true">
+
+    <img src="assets/logo/visionary-sound-logo.png"
+         alt="Visionary Sound"
+         class="loader__logo">
+
+    <div class="loader__ring"></div>
+
+    <h2 class="loader__title">
+        Visionary Sound
+    </h2>
+
+    <p class="loader__text">
+        Initializing AI Navigation...
+    </p>
+
+  </div>
+
+  <!-- ==================== SCROLL PROGRESS BAR ==================== -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- ==================== MOUSE GLOW ==================== -->
+  <div class="mouse-glow" id="mouseGlow" aria-hidden="true"></div>
+
+  <!-- ==================== NAVBAR ==================== -->
+  <header class="navbar" id="navbar">
+    <nav class="navbar__inner container" aria-label="Main navigation">
+      <a href="#hero" class="navbar__brand" aria-label="Visionary Sound home">
+        <!-- Official Visionary Sound logo (do not modify the asset) -->
+        <img src="assets/logo/Visionary_sound_LOGO_-removebg-preview.png" alt="Visionary Sound" class="brand-logo" />
+      </a>
+
+      <ul class="navbar__links" id="navLinks">
+        <li><a href="#about" class="navbar__link">About</a></li>
+        <li><a href="#research" class="navbar__link">Research</a></li>
+        <li><a href="#technology" class="navbar__link">Technology</a></li>
+        <li><a href="#features" class="navbar__link">Features</a></li>
+        <li><a href="#how-it-works" class="navbar__link">How&nbsp;It&nbsp;Works</a></li>
+        <li><a href="#demo" class="navbar__link">Demo</a></li>
+        <li><a href="#showcase" class="navbar__link">Product</a></li>
+        <li><a href="#faq" class="navbar__link">FAQ</a></li>
+        <li><a href="#contact" class="navbar__link navbar__cta">Contact&nbsp;Us</a></li>
+      </ul>
+
+      <button class="navbar__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!-- ==================== 1. HERO ==================== -->
+    <section class="hero" id="hero">
+      <canvas id="particleCanvas" class="hero__particles" aria-hidden="true"></canvas>
+      <div class="blob blob--1" aria-hidden="true"></div>
+      <div class="blob blob--2" aria-hidden="true"></div>
+
+      <div class="hero__content container">
+        <div class="hero__inner">
+          <!-- Left: headline + CTAs -->
+          <div class="hero__text">
+            <p class="hero__eyebrow reveal">AI-Powered Assistive Mobility</p>
+            <h1 class="hero__title reveal">
+              See Beyond <span class="gradient-text">Vision</span>
+            </h1>
+            <p class="hero__typing" aria-live="polite">
+              <span id="typingText"></span><span class="hero__cursor" aria-hidden="true">|</span>
+            </p>
+            <p class="hero__sub reveal">
+              Smart AI Glasses and a Smart Cane working together — computer vision, LiDAR
+              and real-time voice guidance that help visually impaired people move through
+              the world safely and independently.
+            </p>
+            <div class="hero__actions reveal">
+              <a href="#demo" class="btn btn--primary">
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M8 5.5v13l11-6.5-11-6.5z" fill="currentColor"/></svg>
+                Watch Demo
+              </a>
+              <a href="#about" class="btn btn--ghost">Learn More</a>
+            </div>
+          </div>
+
+          <!-- Right: dedicated placeholder for the official poster.
+               ─────────────────────────────────────────────────────
+               TO ADD THE POSTER: delete the placeholder <div> below
+               and paste in its place:
+                 <img src="assets/images/YOUR-POSTER.png"
+                      alt="Visionary Sound official poster" />
+               ───────────────────────────────────────────────────── -->
+          <div class="hero__poster reveal">
+            <img
+                src="assets/images/poster-daylight.png"
+                alt="Visionary Sound Official Poster"
+                class="hero__poster-image">
+          </div>
+        </div>
+
+        <!-- Tactile path scroll hint -->
+        <a href="#about" class="hero__scroll-hint" aria-label="Scroll to About section">
+          <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ==================== 2. ABOUT ==================== -->
+    <section class="section about" id="about">
+      <div class="container grid-2">
+        <div class="about__text">
+          <p class="section__eyebrow reveal">About Visionary Sound</p>
+          <h2 class="section__title reveal">Every person deserves to<br />walk without fear.</h2>
+          <p class="reveal">
+            Visionary Sound is a pair of smart glasses and a smart cane that work together
+            like a trusted companion. They notice what is around you, understand it, and
+            quietly guide you — with a gentle voice and a soft vibration in your hand.
+          </p>
+          <p class="reveal">
+            We started this project after walking beside visually impaired people on real
+            streets. We saw how a simple journey — to the market, to school, to a friend's
+            home — becomes a daily act of courage. A cane can tell you <em>something</em> is
+            there. It cannot tell you <em>what</em> it is, or which way is safe.
+          </p>
+          <p class="reveal">
+            So we chose not to replace the cane people already trust. We chose to make it
+            wiser — so that every step feels guided, and no one has to depend on someone
+            else just to move through their own city.
+          </p>
+
+          <div class="about__mv">
+            <div class="about__mv-card glass reveal">
+              <h3>
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4.5" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="1.4" fill="currentColor"/></svg>
+                Our Mission
+              </h3>
+              <p>To give visually impaired people safe, confident and independent movement — every day, everywhere.</p>
+            </div>
+            <div class="about__mv-card glass reveal">
+              <h3>
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7z" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.6"/></svg>
+                Our Vision
+              </h3>
+              <p>A world where losing sight never means losing freedom — where every street feels open and walkable.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Illustration placeholder -->
+        <figure class="about__visual glass reveal">
+
+            <img
+                src="assets/images/product.png"
+                alt="Visionary Sound Smart Glasses and Smart Cane"
+                class="about__image">
+
+        </figure>
+      </div>
+    </section>
+
+    <!-- ==================== 3. OUR RESEARCH JOURNEY ==================== -->
+    <section class="section research" id="research">
+      <div class="container">
+        <div class="research__intro">
+          <p class="section__eyebrow reveal">Our Research Journey</p>
+          <h2 class="section__title reveal">We listened first.<br />Then we built.</h2>
+          <p class="reveal">
+            Visionary Sound was not born in a lab. It began on footpaths, in community
+            centers and in long, honest conversations. We spent time with visually
+            impaired people and the organizations that support them, walking their daily
+            routes and seeing the world the way they experience it.
+          </p>
+          <p class="reveal">
+            Every crossing, every crowded corridor and every unexpected obstacle taught us
+            something a textbook never could. We noted where people hesitated, what made
+            them feel unsafe, and what would truly help. Then we came back — again and
+            again — with prototypes in hand, collected feedback, and improved the system
+            with every observation.
+          </p>
+          <p class="reveal">
+            This journey shaped every detail of Visionary Sound. It is why the product
+            feels less like a gadget and more like a companion built by people who
+            genuinely listened.
+          </p>
+        </div>
+
+        <!-- Photo gallery — real photographs will replace these placeholders.
+             To add a photo: replace the .photo-slot__frame <div> with
+             <img src="assets/images/your-photo.jpg" alt="..." class="photo-slot__img" /> -->
+        <div class="research__gallery">
+          <figure class="photo-slot glass reveal">
+            <img
+                src="assets/images/group photo.jpeg"
+                alt="NGO Visit"
+                class="photo-slot__img">
+            <figcaption>NGO Visit</figcaption>
+          </figure>
+
+          <figure class="photo-slot glass reveal">
+            <img
+                src="assets/images/talking photo.jpeg"
+                alt="Talking with Visually Impaired People"
+                class="photo-slot__img">
+            <figcaption>Talking with Visually Impaired People</figcaption>
+          </figure>
+
+          <figure class="photo-slot glass reveal">
+            <img
+                src="assets/images/Prototype Discussion Photo .jpeg"
+                alt="Research Discussions"
+                class="photo-slot__img">
+            <figcaption>Research Discussions</figcaption>
+          </figure>
+
+          <figure class="photo-slot glass reveal">
+            <img
+                src="assets/images/testing.jpeg"
+                alt="Testing Sessions"
+                class="photo-slot__img">
+            <figcaption>Testing Sessions</figcaption>
+          </figure>
+
+         
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 4. OUR TECHNOLOGY ==================== -->
+    <section class="section tech" id="technology">
+      <div class="container">
+        <p class="section__eyebrow reveal">Our Technology</p>
+        <h2 class="section__title reveal">Smart technology,<br />explained simply.</h2>
+        <p class="section__sub reveal">No jargon here — this is what the system actually does for you, in plain words.</p>
+
+        <div class="tech__grid">
+          <!-- Card 1 -->
+          <article class="tech__card glass reveal">
+            <div class="tech__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7z" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.6"/></svg>
+            </div>
+            <h3>Smart Vision</h3>
+            <p>The glasses act like a careful pair of eyes — constantly watching the road ahead so you don't have to worry about what's coming.</p>
+          </article>
+          <!-- Card 2 -->
+          <article class="tech__card glass reveal">
+            <div class="tech__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7l8-4z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9 12l2 2 4-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3>Obstacle Detection</h3>
+            <p>People, vehicles, poles, steps, even hanging branches — the system notices them from far away, long before you reach them.</p>
+          </article>
+          <!-- Card 3 -->
+          <article class="tech__card glass reveal">
+            <div class="tech__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M6 21c2-6 2-12 6-18 4 6 4 12 6 18" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M9 13h6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="1 3"/><path d="M8 17h8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="1 3"/></svg>
+            </div>
+            <h3>Safe Navigation</h3>
+            <p>Instead of just warning you, the system finds the clear way forward and gently guides you along it, step by step.</p>
+          </article>
+          <!-- Card 4 -->
+          <article class="tech__card glass reveal">
+            <div class="tech__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M12 3a4 4 0 014 4v4a4 4 0 01-8 0V7a4 4 0 014-4z" stroke="currentColor" stroke-width="1.6"/><path d="M5 11a7 7 0 0014 0M12 18v3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+            </div>
+            <h3>Voice Guidance</h3>
+            <p>A calm, friendly voice tells you what's around and where to go — in your own language, like a companion walking beside you.</p>
+          </article>
+          <!-- Card 5 -->
+          <article class="tech__card glass reveal">
+            <div class="tech__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M4 12h3l2-6 4 12 2-6h5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3>Vibration Feedback</h3>
+            <p>The cane's handle gives soft vibrations you can feel — quiet signals that keep you on the safe path even in noisy places.</p>
+          </article>
+          <!-- Card 6 -->
+          <article class="tech__card glass reveal">
+            <div class="tech__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M13 2L4 14h6l-1 8 9-12h-6l1-8z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+            </div>
+            <h3>Real-Time Assistance</h3>
+            <p>Everything happens instantly. The moment something changes around you, the guidance updates — faster than a blink.</p>
+          </article>
+          <!-- Card 7 -->
+          <article class="tech__card glass reveal">
+            <div class="tech__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M12 2l2.4 6.8L21 9.2l-5 4.3 1.6 6.5L12 16.8 6.4 20l1.6-6.5-5-4.3 6.6-.4L12 2z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>
+            </div>
+            <h3>AI-Powered Decisions</h3>
+            <p>The built-in intelligence doesn't just see — it understands. It weighs what's around you and chooses the safest way forward.</p>
+          </article>
+          <!-- Card 8 -->
+          <article class="tech__card glass reveal">
+            <div class="tech__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.6"/><path d="M12 7v5l3 3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3>Always Ready</h3>
+            <p>Day or night, sunshine or shadow, with or without internet — the core guidance keeps working wherever you go.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 4. FEATURES ==================== -->
+    <section class="section features" id="features">
+      <div class="blob blob--3" aria-hidden="true"></div>
+      <div class="container">
+        <p class="section__eyebrow reveal">Features</p>
+        <h2 class="section__title reveal">Designed for real streets,<br />not lab demos.</h2>
+
+        <div class="features__grid">
+          <article class="feature glass reveal" tabindex="0">
+            <span class="feature__num" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M13 2L4 14h6l-1 8 9-12h-6l1-8z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+            </span>
+            <h3>Spots Danger Early</h3>
+            <p>Notices obstacles up to 10 metres away — still or moving — and guides you around them before you ever get close.</p>
+          </article>
+
+          <article class="feature glass reveal" tabindex="0">
+            <span class="feature__num" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M4 12h3l2-6 4 12 2-6h5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <h3>Guidance You Can Feel</h3>
+            <p>Gentle vibrations in the cane's handle tell you which way to go — perfect for busy, noisy streets where voices get lost.</p>
+          </article>
+
+          <article class="feature glass reveal" tabindex="0">
+            <span class="feature__num" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="10" r="3" stroke="currentColor" stroke-width="1.6"/><path d="M12 2a8 8 0 018 8c0 5.3-8 12-8 12S4 15.3 4 10a8 8 0 018-8z" stroke="currentColor" stroke-width="1.6"/></svg>
+            </span>
+            <h3>Knows the Way</h3>
+            <p>Tell it where you want to go and it guides you there, turn by turn — outdoors on the street and indoors in buildings.</p>
+          </article>
+
+          <article class="feature glass reveal" tabindex="0">
+            <span class="feature__num" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><rect x="7" y="2" width="10" height="20" rx="2.5" stroke="currentColor" stroke-width="1.6"/><path d="M11 18h2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+            </span>
+            <h3>Family Stays Connected</h3>
+            <p>Loved ones can see where you are and get an instant alert if you need help — peace of mind for the whole family.</p>
+          </article>
+
+          <article class="feature glass reveal" tabindex="0">
+            <span class="feature__num" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7l8-4z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9 12l2 2 4-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <h3>Help at One Press</h3>
+            <p>One button instantly shares your location with your emergency contacts. If you fall, it can even call for help by itself.</p>
+          </article>
+
+          <article class="feature glass reveal" tabindex="0">
+            <span class="feature__num" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M7 18a5 5 0 01-.6-9.97A6 6 0 0118 9.5 4.25 4.25 0 0117.25 18H7z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M12 21v-6m0 0l-2.5 2.5M12 15l2.5 2.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <h3>Works Without Internet</h3>
+            <p>All the important safety features work on the device itself — no signal, no problem. Your safety never depends on a network.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 6. HOW IT WORKS ==================== -->
+    <section class="section how" id="how-it-works">
+  <div class="container">
+    <p class="section__eyebrow reveal">How It Works</p>
+    <h2 class="section__title reveal">The Virtual Tactile Path —<br />an invisible guide you can feel.</h2>
+    <p class="section__sub reveal">
+      You may have felt the yellow tactile tiles at railway stations — raised lines you
+      follow with your cane. Our system creates that same guiding line <em>virtually</em>,
+      anywhere you walk, and lets you feel it through gentle vibrations.
+    </p>
+
+    <div class="how__layout">
+
+      <div class="how__left">
+        <ol class="timeline">
+          <li class="timeline__step reveal">
+            <span class="timeline__dot" aria-hidden="true">1</span>
+            <div class="timeline__card glass">
+              <h3>Environment Detection</h3>
+              <p>The smart glasses and smart cane quietly observe everything around you — the path, the people, the traffic, the obstacles.</p>
+            </div>
+          </li>
+          <li class="timeline__step reveal">
+            <span class="timeline__dot" aria-hidden="true">2</span>
+            <div class="timeline__card glass">
+              <h3>AI Understands the Surroundings</h3>
+              <p>The built-in intelligence makes sense of what it sees — what each thing is, how far away it is, and whether it's moving.</p>
+            </div>
+          </li>
+          <li class="timeline__step timeline__step--highlight reveal">
+            <span class="timeline__dot" aria-hidden="true">3</span>
+            <div class="timeline__card glass">
+              <span class="timeline__badge">The heart of the system</span>
+              <h3>A Safe Virtual Tactile Path Is Generated</h3>
+              <p>The system draws an invisible guiding line on the ground ahead — a safe walking path that bends smoothly around every obstacle, always leading toward open space.</p>
+            </div>
+          </li>
+          <li class="timeline__step reveal">
+            <span class="timeline__dot" aria-hidden="true">4</span>
+            <div class="timeline__card glass">
+              <h3>The Smart Cane Detects the Path</h3>
+              <p>The cane always knows exactly where this virtual line is — just like its tip would find the raised tiles on a real tactile path.</p>
+            </div>
+          </li>
+          <li class="timeline__step reveal">
+            <span class="timeline__dot" aria-hidden="true">5</span>
+            <div class="timeline__card glass">
+              <h3>The Cane Produces Vibration Feedback</h3>
+              <p>Soft, distinct vibration patterns in the handle tell you where the path is — drift left or right, and you feel it immediately.</p>
+            </div>
+          </li>
+          <li class="timeline__step reveal">
+            <span class="timeline__dot" aria-hidden="true">6</span>
+            <div class="timeline__card glass">
+              <h3>You Follow the Vibration</h3>
+              <p>Walking with it feels natural and familiar — like following physical tactile tiles, except this path travels with you, everywhere.</p>
+            </div>
+          </li>
+          <li class="timeline__step reveal">
+            <span class="timeline__dot" aria-hidden="true">7</span>
+            <div class="timeline__card glass">
+              <h3>Safe &amp; Confident Navigation</h3>
+              <p>Step after step, the voice and the vibrations work together — and an ordinary walk becomes calm, confident and independent.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+        <!-- Explainer callout -->
+        <aside class="how__note glass reveal">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.6"/><path d="M12 8h.01M12 11v5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          <p>
+            <strong>Why vibrations?</strong> The vibration patterns are carefully designed to feel
+            like walking on physical tactile paving. Because the sensation is already familiar,
+            there's almost nothing new to learn — you simply follow the feeling, and the virtual
+            path keeps you safe wherever tactile tiles don't exist.
+          </p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ==================== DEMO VIDEO ==================== -->
+    <section class="section demo" id="demo">
+      <div class="container container--narrow demo__container">
+        <p class="section__eyebrow reveal">Demo Video</p>
+        <h2 class="section__title reveal">Watch Visionary Sound in action.</h2>
+        <p class="section__sub reveal">A real walk-through of AI detection, path planning and voice guidance — captured live on our prototype.</p>
+
+        <!-- Responsive 16:9 video frame.
+             ─────────────────────────────────────────────────────────────
+             TO ADD YOUR DEMO VIDEO:
+             Delete the <div class="demo__placeholder"> block below and
+             paste ONE of the following inside .demo__frame:
+
+             Local file:
+               <video class="demo__video" controls poster="assets/images/poster-hero.png">
+                 <source src="assets/videos/demo.mp4" type="video/mp4" />
+               </video>
+
+             YouTube:
+               <iframe class="demo__video" src="https://www.youtube.com/embed/VIDEO_ID"
+                       title="Visionary Sound demo video" loading="lazy"
+                       allow="accelerometer; autoplay; encrypted-media; picture-in-picture"
+                       allowfullscreen></iframe>
+             ───────────────────────────────────────────────────────────── -->
+        <div class="demo__frame glass reveal">
+          <video class="demo__video"
+                controls
+                autoplay
+                muted
+                loop
+                playsinline
+                poster="assets/images/poster-hero.png">
+
+              <source src="assets/Video/final-product-video.mp4" type="video/mp4">
+
+          </video>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 8. PRODUCT SHOWCASE ==================== -->
+    <section class="section showcase" id="showcase">
+      <div class="blob blob--4" aria-hidden="true"></div>
+      <div class="container">
+        <p class="section__eyebrow reveal">Product Showcase</p>
+        <h2 class="section__title reveal">The hardware behind the vision.</h2>
+        <p class="section__sub reveal">Product renders are on their way — each frame below is ready for the final images.</p>
+
+        <!-- To add a render: replace a .showcase__media <div>'s inner content with
+             <img src="assets/images/your-render.png" alt="..." /> (keep the <div>) -->
+        <div class="showcase__grid">
+          <article class="showcase__item glass reveal">
+            <div class="showcase__media">
+                <img src="assets/images/glasses.png"
+                      alt="Visionary Sound Smart Glasses">
+            </div>
+            <h3>Smart Glasses</h3>
+            <p>A lightweight frame that watches the road ahead and speaks to you privately — comfortable enough to wear all day.</p>
+          </article>
+          <article class="showcase__item glass reveal">
+            <div class="showcase__media">
+                <img src="assets/images/cane.png"
+                      alt="Visionary Sound Smart Cane">
+            </div>
+            <h3>Smart Cane</h3>
+            <p>The familiar white cane, made wiser — it senses the surroundings, vibrates to guide you, and calls for help when needed.</p>
+          </article>
+          <article class="showcase__item glass reveal">
+            <div class="showcase__media">
+                <img src="assets/images/product.png"
+                      alt="Complete Visionary Sound System">
+            </div>
+            <h3>Complete System</h3>
+            <p>Glasses, cane and mobile app working as one — each part covering what the others can't see or feel.</p>
+          </article>
+          <article class="showcase__item glass reveal">
+            <div class="showcase__media" role="img" aria-label="Image placeholder: Hardware View">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3" stroke="currentColor" stroke-width="1.6"/><circle cx="9" cy="9" r="2" stroke="currentColor" stroke-width="1.6"/><path d="M21 15l-5-5-6 6-2-2-5 5" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+              <span class="showcase__tag">Render placeholder</span>
+            </div>
+            <h3>Hardware View</h3>
+            <p>A closer look inside — the sensors, processors and craftsmanship that make the guidance fast, reliable and safe.</p>
+          </article>
+          <article class="showcase__item glass reveal">
+            <div class="showcase__media">
+                <img src="assets/images/product in use.png"
+                      alt="Visionary Sound in Use">
+            </div>
+            <h3>Product in Use</h3>
+            <p>Real people, real streets — how Visionary Sound fits naturally into an everyday walk through the city.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 7. WHY CHOOSE US (COMPARISON) ==================== -->
+    <section class="section compare" id="compare">
+      <div class="container">
+        <p class="section__eyebrow reveal">Why Choose Visionary Sound</p>
+        <h2 class="section__title reveal">A century of the same cane.<br />Time for an upgrade.</h2>
+
+        <div class="compare__wrap glass reveal">
+          <table class="compare__table">
+            <caption class="sr-only">Comparison between a normal cane and Visionary Sound</caption>
+            <thead>
+              <tr>
+                <th scope="col">Capability</th>
+                <th scope="col">Normal Cane</th>
+                <th scope="col" class="compare__vs">Visionary Sound</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>Obstacle detection range</td><td>~1 metre (contact)</td><td class="yes">Up to 10 m, before contact</td></tr>
+              <tr><td>Knows <em>what</em> the obstacle is</td><td class="no">No</td><td class="yes">Yes — it recognizes what's ahead</td></tr>
+              <tr><td>Overhead obstacles (branches, signs)</td><td class="no">Missed</td><td class="yes">Noticed well in advance</td></tr>
+              <tr><td>Voice guidance</td><td class="no">None</td><td class="yes">Real-time, 20+ languages</td></tr>
+              <tr><td>GPS navigation</td><td class="no">None</td><td class="yes">Turn-by-turn routing</td></tr>
+              <tr><td>Emergency SOS</td><td class="no">None</td><td class="yes">One-press live location alert</td></tr>
+              <tr><td>Works in darkness</td><td>Same as daytime</td><td class="yes">Yes — it senses even in the dark</td></tr>
+              <tr><td>Familiar to use</td><td class="yes">Yes</td><td class="yes">Yes — it still is a cane</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 8. STATISTICS ==================== -->
+    <section class="section stats" id="stats">
+      <div class="container">
+        <p class="section__eyebrow reveal">By the Numbers</p>
+        <h2 class="section__title reveal">Performance you can trust your steps to.</h2>
+
+        <div class="stats__grid">
+          <div class="stat glass reveal">
+            <span class="stat__value"><span class="counter" data-target="95">0</span>%</span>
+            <span class="stat__label">Detection Accuracy</span>
+          </div>
+          <div class="stat glass reveal">
+            <span class="stat__value"><span class="counter" data-target="120">0</span>ms</span>
+            <span class="stat__label">Response Time</span>
+          </div>
+          <div class="stat glass reveal">
+            <span class="stat__value"><span class="counter" data-target="30">0</span> FPS</span>
+            <span class="stat__label">Detection Speed</span>
+          </div>
+          <div class="stat glass reveal">
+            <span class="stat__value"><span class="counter" data-target="80">0</span>%</span>
+            <span class="stat__label">Fewer Collisions*</span>
+          </div>
+        </div>
+        <p class="stats__note reveal">*Based on internal prototype trials versus a standard white cane.</p>
+      </div>
+    </section>
+
+    <!-- ==================== 9. TESTIMONIALS ==================== -->
+    <section class="section testimonials" id="testimonials">
+      <div class="container">
+        <p class="section__eyebrow reveal">Voices of Our Users</p>
+        <h2 class="section__title reveal">Trusted by the people who matter most.</h2>
+
+        <div class="testimonials__grid">
+          <figure class="testimonial glass reveal">
+            <svg class="testimonial__quote" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12c0-4 2.5-6.5 6-7l.6 1.8C9.4 7.5 8.4 8.7 8.2 10H11v7H5v-5zm9 0c0-4 2.5-6.5 6-7l.6 1.8c-2.2.7-3.2 1.9-3.4 3.2H20v7h-6v-5z" fill="currentColor"/></svg>
+            <blockquote>For the first time, I walked to the market alone and the voice told me about the parked scooter before my cane ever touched it. It felt like walking with a friend.</blockquote>
+            <figcaption>
+              <span class="testimonial__name">Ramesh K.</span>
+              <span class="testimonial__role">Early trial user, Gwalior</span>
+            </figcaption>
+          </figure>
+
+          <figure class="testimonial glass reveal">
+            <svg class="testimonial__quote" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12c0-4 2.5-6.5 6-7l.6 1.8C9.4 7.5 8.4 8.7 8.2 10H11v7H5v-5zm9 0c0-4 2.5-6.5 6-7l.6 1.8c-2.2.7-3.2 1.9-3.4 3.2H20v7h-6v-5z" fill="currentColor"/></svg>
+            <blockquote>What impressed us is that it speaks Hindi naturally. Most assistive devices are built for the West. This one is built for our members.</blockquote>
+            <figcaption>
+              <span class="testimonial__name">Sunita Sharma</span>
+              <span class="testimonial__role">NGO Coordinator, Blind Welfare Association</span>
+            </figcaption>
+          </figure>
+
+          <figure class="testimonial glass reveal">
+            <svg class="testimonial__quote" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12c0-4 2.5-6.5 6-7l.6 1.8C9.4 7.5 8.4 8.7 8.2 10H11v7H5v-5zm9 0c0-4 2.5-6.5 6-7l.6 1.8c-2.2.7-3.2 1.9-3.4 3.2H20v7h-6v-5z" fill="currentColor"/></svg>
+            <blockquote>What stood out immediately is how seriously this team engineers for safety. They are solving a real problem with real discipline and heart.</blockquote>
+            <figcaption>
+              <span class="testimonial__name">Mr. Aasheesh Singh Chandel</span>
+              <span class="testimonial__role">Director, IdeaPad Incubation Center</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 10. FAQ ==================== -->
+    <section class="section faq" id="faq">
+      <div class="container container--narrow">
+        <p class="section__eyebrow reveal">FAQ</p>
+        <h2 class="section__title reveal">Questions, answered.</h2>
+
+        <div class="faq__list">
+          <div class="faq__item glass reveal">
+            <button class="faq__question" aria-expanded="false">
+              <span>Does Visionary Sound replace the white cane?</span>
+              <svg class="faq__chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <div class="faq__answer"><p>No — and that's deliberate. The white cane is trusted, legally recognized and never runs out of battery. We enhance it with sensors, haptics and AI so users keep everything they rely on and gain everything technology can add.</p></div>
+          </div>
+
+          <div class="faq__item glass reveal">
+            <button class="faq__question" aria-expanded="false">
+              <span>Does it need an internet connection?</span>
+              <svg class="faq__chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <div class="faq__answer"><p>Core safety features — object detection, obstacle avoidance and voice guidance — run entirely on-device. Internet is only used for optional services like map updates and the companion app.</p></div>
+          </div>
+
+          <div class="faq__item glass reveal">
+            <button class="faq__question" aria-expanded="false">
+              <span>How long does the battery last?</span>
+              <svg class="faq__chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <div class="faq__answer"><p>The system is designed for a full day of typical use on one charge, with fast charging over USB-C. Even with an empty battery, the cane still works as a normal cane.</p></div>
+          </div>
+
+          <div class="faq__item glass reveal">
+            <button class="faq__question" aria-expanded="false">
+              <span>Which languages does the voice guidance support?</span>
+              <svg class="faq__chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <div class="faq__answer"><p>Hindi and English out of the box, with support for 20+ Indian languages — because assistive technology should speak the user's language, not the other way around.</p></div>
+          </div>
+
+          <div class="faq__item glass reveal">
+            <button class="faq__question" aria-expanded="false">
+              <span>When can I buy it?</span>
+              <svg class="faq__chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <div class="faq__answer"><p>We're currently in the prototype and pilot phase, working with NGOs and early users. Join the newsletter below to be first in line for the pilot program and launch updates.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 11. CONTACT ==================== -->
+    <section class="section contact" id="contact">
+      <div class="blob blob--5" aria-hidden="true"></div>
+      <div class="container">
+        <p class="section__eyebrow reveal">Contact</p>
+        <h2 class="section__title reveal">Let's build accessible mobility together.</h2>
+        <p class="section__sub reveal">Investors, NGOs, accessibility partners and early users — we'd love to hear from you.</p>
+
+        <div class="contact__grid">
+          <!-- Contact form -->
+          <form
+          class="contact__form glass reveal"
+          id="contactForm"
+          action="https://formsubmit.co/visionarysound.startup@gmail.com"
+          method="POST">
+            <div class="form__row">
+              <div class="form__group">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" placeholder="Your full name" required autocomplete="name" />
+              </div>
+              <div class="form__group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="you@example.com" required autocomplete="email" />
+              </div>
+            </div>
+            <div class="form__group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="Partnership, pilot program, press…" required />
+            </div>
+            <div class="form__group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell us how we can help" required></textarea>
+              <input type="hidden" name="_captcha" value="false">
+
+              <input type="hidden"
+              name="_subject"
+              value="New Contact Form Submission">
+
+              <input type="hidden"
+              name="_next"
+              value="https://visionarysound.in">
+            </div>
+            <button type="submit" class="btn btn--primary btn--full">
+              Send Message
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12h14m0 0l-6-6m6 6l-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <p class="form__status" id="formStatus" role="status" aria-live="polite"></p>
+          </form>
+
+          <!-- Contact info + map -->
+          <div class="contact__info">
+            <div class="contact__map glass reveal" role="img" aria-label="Map placeholder showing our location in Gwalior">
+              <svg viewBox="0 0 300 160" aria-hidden="true">
+                <g stroke="rgba(27,43,92,.18)" stroke-width="1.5">
+                  <path d="M0 40h300M0 90h300M0 130h300M60 0v160M140 0v160M225 0v160"/>
+                </g>
+                <circle cx="150" cy="80" r="26" fill="rgba(249,115,22,.12)"/>
+                <path d="M150 60a14 14 0 0114 14c0 10-14 24-14 24s-14-14-14-24a14 14 0 0114-14z" fill="#F97316"/>
+                <circle cx="150" cy="74" r="5" fill="#FFFFFF"/>
+              </svg>
+              <span class="showcase__tag">Google Map placeholder</span>
+            </div>
+
+            <ul class="contact__details">
+              <li class="glass reveal">
+                <span class="contact__icon" aria-hidden="true"><i class="fa-solid fa-envelope"></i></span>
+                <div><strong>Email</strong><a href="mailto:visionarysound.startup@gmail.com">visionarysound.startup@gmail.com</a></div>
+              </li>
+              <li class="glass reveal">
+                <span class="contact__icon" aria-hidden="true"><i class="fa-solid fa-phone"></i></span>
+                <div>
+                  <strong>Phone</strong>
+                  <a href="tel:+919685033392">+91 96850 33392</a><br />
+                  <a href="tel:+917389760488">+91 73897 60488</a>
+                </div>
+              </li>
+              <li class="glass reveal">
+                <span class="contact__icon" aria-hidden="true"><i class="fa-solid fa-location-dot"></i></span>
+                <div><strong>Location</strong><span>Gwalior, Madhya Pradesh, India</span></div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== 12. FOOTER ==================== -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a href="#hero" class="navbar__brand" aria-label="Visionary Sound home">
+          <!-- Official Visionary Sound logo -->
+          <img src="assets/logo/Visionary sound LOGO 2.jpeg" alt="Visionary Sound" class="brand-logo brand-logo--footer" />
+        </a>
+        <p>AI-powered mobility for visually impaired people. See beyond vision.</p>
+        <!-- Social icons only — add your profile URLs to each href later -->
+        <div class="footer__social">
+          <a href="https://www.instagram.com/visionarysound2026?igsh=MXRtdjYzcW1pMG5y" aria-label="Visionary Sound on Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://www.linkedin.com/company/visionary-sound-1/" aria-label="Visionary Sound on LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="#" aria-label="Visionary Sound on GitHub"><i class="fa-brands fa-github"></i></a>
+          <a href="#" aria-label="Visionary Sound on YouTube"><i class="fa-brands fa-youtube"></i></a>
+          <a href="#" aria-label="Visionary Sound on Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="https://x.com/VisionarySound3" aria-label="Visionary Sound on X (Twitter)"><i class="fa-brands fa-x-twitter"></i></a>
+        </div>
+      </div>
+
+      <nav class="footer__col" aria-label="Quick links">
+        <h4>Quick Links</h4>
+        <a href="#about">About</a>
+        <a href="#research">Research Journey</a>
+        <a href="#technology">Technology</a>
+        <a href="#features">Features</a>
+        <a href="#how-it-works">How It Works</a>
+        <a href="#showcase">Product</a>
+      </nav>
+
+      <nav class="footer__col" aria-label="Support links">
+        <h4>Support</h4>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+      </nav>
+
+      <div class="footer__col footer__newsletter">
+        <h4>Newsletter</h4>
+        <p>Get pilot-program invites and product updates. No spam.</p>
+        <form class="newsletter__form" id="newsletterForm" novalidate>
+          <label for="newsletterEmail" class="sr-only">Email address</label>
+          <input type="email" id="newsletterEmail" placeholder="Your email" required autocomplete="email" />
+          <button type="submit" class="btn btn--primary" aria-label="Subscribe to newsletter">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12h14m0 0l-6-6m6 6l-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </form>
+        <p class="form__status" id="newsletterStatus" role="status" aria-live="polite"></p>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <p>© <span id="year">2026</span> Visionary Sound. All rights reserved. Made with purpose in Gwalior, India.</p>
+    </div>
+  </footer>
+
+  <!-- ==================== BACK TO TOP ==================== -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 19V5m0 0l-6 6m6-6l6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+
+  <!-- Scripts (deferred for performance) -->
+  <script src="js/particles.js" defer></script>
+  <script src="js/animations.js" defer></script>
+  <script src="js/counter.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

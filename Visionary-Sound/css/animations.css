@@ -1,0 +1,89 @@
+/* ============================================================
+   VISIONARY SOUND — animations.css
+   Keyframes, scroll-reveal system, blobs and ambient motion.
+   Light theme — soft navy/orange ambient light.
+   ============================================================ */
+
+/* ---------- 1. Keyframes ---------- */
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+/* Blue→orange / orange→gold gradient animation */
+@keyframes gradientShift {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Tactile-path scroll-hint dots */
+@keyframes dotPulse {
+  0%, 100% { opacity: 0.25; transform: translateY(0); }
+  50%      { opacity: 1;    transform: translateY(4px); }
+}
+
+/* Floating blobs */
+@keyframes blobFloat {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  33%      { transform: translate(40px, -50px) scale(1.08); }
+  66%      { transform: translate(-30px, 30px) scale(0.94); }
+}
+
+/* Soft warm glow pulse (demo play button, highlighted dots) */
+@keyframes glowPulse {
+  0%, 100% { box-shadow: 0 10px 26px rgba(249, 115, 22, 0.28); }
+  50%      { box-shadow: 0 12px 40px rgba(249, 115, 22, 0.5); }
+}
+
+/* ---------- 2. Floating blobs (very soft brand tints) ---------- */
+.blob {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(90px);
+  pointer-events: none;
+  z-index: 0;
+  animation: blobFloat 16s ease-in-out infinite;
+}
+.blob--1 { width: 480px; height: 480px; top: -140px; left: -160px; background: rgba(249, 115, 22, 0.10); }
+.blob--2 { width: 420px; height: 420px; bottom: -120px; right: -140px; background: rgba(27, 43, 92, 0.08); animation-delay: -6s; }
+.blob--3 { width: 380px; height: 380px; top: 10%; right: -140px; background: rgba(251, 175, 60, 0.10); animation-delay: -3s; }
+.blob--4 { width: 360px; height: 360px; bottom: 0; left: -140px; background: rgba(27, 43, 92, 0.07); animation-delay: -9s; }
+.blob--5 { width: 400px; height: 400px; top: 5%; left: 45%; background: rgba(249, 115, 22, 0.07); animation-delay: -12s; }
+
+/* ---------- 3. Scroll-reveal system (Intersection Observer) ----------
+   Elements start hidden; JS adds .visible when they enter the viewport.
+   Staggering is applied via inline transition-delay in animations.js.  */
+.reveal {
+  opacity: 0;
+  transform: translateY(34px);
+  transition:
+    opacity 0.8s var(--ease),
+    transform 0.8s var(--ease);
+  will-change: opacity, transform;
+}
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Timeline dots glow softly once revealed */
+.timeline__step.visible .timeline__dot {
+  animation: glowPulse 2.6s ease-in-out infinite;
+}
+
+/* ---------- 4. Reduced motion (accessibility) ---------- */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  .reveal { opacity: 1; transform: none; }
+  .hero__particles, .mouse-glow, .blob { display: none; }
+}
